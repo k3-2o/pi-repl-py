@@ -1,5 +1,7 @@
 # pi-repl-py
 
+> **Archived:** Development moved to [`pi-repl-py`](https://github.com/k3-2o/agent.d/tree/main/packages/pi-repl-py).
+
 A [pi](https://pi.dev) extension that gives the agent a single `execute` tool backed by a
 **persistent Python evaluator**: a real `ipython` kernel that keeps variables, functions, imports,
 and data alive across every call and turn.
